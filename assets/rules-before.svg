@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 345 350" width="345" height="350" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Before: an endless stack of hand-written rules.</title>
+
+  <!-- Panels -->
+  <rect x="10" y="10" width="325" height="330" rx="14" fill="#FFFFFF" stroke="#D1D1D1"/>
+
+  <!-- ============ BEFORE ============ -->
+  <text x="172" y="40" text-anchor="middle" font-size="16" font-weight="600" fill="#993C1D">Before: write every rule</text>
+
+  <!-- Rule cards, stacked and growing -->
+  <g font-size="11" fill="#4A1B0C">
+    <rect x="40" y="58" width="250" height="30" rx="5" fill="#FAECE7" stroke="#993C1D"/>
+    <text x="52" y="77">if "lottery" in email: spam</text>
+    <rect x="40" y="94" width="250" height="30" rx="5" fill="#FAECE7" stroke="#993C1D"/>
+    <text x="52" y="113">if "l0ttery" in email: spam</text>
+    <rect x="40" y="130" width="250" height="30" rx="5" fill="#FAECE7" stroke="#993C1D"/>
+    <text x="52" y="149">if "prize" in email: spam   (oops!)</text>
+    <rect x="40" y="166" width="250" height="30" rx="5" fill="#FAECE7" stroke="#993C1D"/>
+    <text x="52" y="185">if top line AND diagonal: "7" ...?</text>
+  </g>
+  <g fill="#F0997B">
+    <rect x="40" y="204" width="250" height="10" rx="3"/>
+    <rect x="44" y="218" width="242" height="10" rx="3"/>
+    <rect x="48" y="232" width="234" height="10" rx="3"/>
+    <rect x="52" y="246" width="226" height="10" rx="3"/>
+  </g>
+  <text x="165" y="276" text-anchor="middle" font-size="12" fill="#712B13">... rule 300, rule 301, rule 302 ...</text>
+
+  <text x="172" y="306" text-anchor="middle" font-size="14" font-weight="600" fill="#2C2C2C">Never finished, never learns</text>
+  <text x="172" y="325" text-anchor="middle" font-size="12" fill="#5E5E5E">(every new case needs a new rule)</text>
+
+</svg>

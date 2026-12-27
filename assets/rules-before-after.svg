@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" width="680" height="350" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Before: an endless stack of hand-written rules. After: one neuron learns its weights from examples.</title>
+
+  <!-- Panels -->
+  <rect x="10" y="10" width="325" height="330" rx="14" fill="#FFFFFF" stroke="#D1D1D1"/>
+  <rect x="345" y="10" width="325" height="330" rx="14" fill="#FFFFFF" stroke="#D1D1D1"/>
+
+  <!-- ============ BEFORE ============ -->
+  <text x="172" y="40" text-anchor="middle" font-size="16" font-weight="600" fill="#993C1D">Before: write every rule</text>
+
+  <!-- Rule cards, stacked and growing -->
+  <g font-size="11" fill="#4A1B0C">
+    <rect x="40" y="58" width="250" height="30" rx="5" fill="#FAECE7" stroke="#993C1D"/>
+    <text x="52" y="77">if "lottery" in email: spam</text>
+    <rect x="40" y="94" width="250" height="30" rx="5" fill="#FAECE7" stroke="#993C1D"/>
+    <text x="52" y="113">if "l0ttery" in email: spam</text>
+    <rect x="40" y="130" width="250" height="30" rx="5" fill="#FAECE7" stroke="#993C1D"/>
+    <text x="52" y="149">if "prize" in email: spam   (oops!)</text>
+    <rect x="40" y="166" width="250" height="30" rx="5" fill="#FAECE7" stroke="#993C1D"/>
+    <text x="52" y="185">if top line AND diagonal: "7" ...?</text>
+  </g>
+  <g fill="#F0997B">
+    <rect x="40" y="204" width="250" height="10" rx="3"/>
+    <rect x="44" y="218" width="242" height="10" rx="3"/>
+    <rect x="48" y="232" width="234" height="10" rx="3"/>
+    <rect x="52" y="246" width="226" height="10" rx="3"/>
+  </g>
+  <text x="165" y="276" text-anchor="middle" font-size="12" fill="#712B13">... rule 300, rule 301, rule 302 ...</text>
+
+  <text x="172" y="306" text-anchor="middle" font-size="14" font-weight="600" fill="#2C2C2C">Never finished, never learns</text>
+  <text x="172" y="325" text-anchor="middle" font-size="12" fill="#5E5E5E">(every new case needs a new rule)</text>
+
+  <!-- ============ AFTER ============ -->
+  <text x="507" y="40" text-anchor="middle" font-size="16" font-weight="600" fill="#0F6E56">After: learn from examples</text>
+
+  <!-- Examples -->
+  <g font-size="11" fill="#042C53">
+    <rect x="365" y="70" width="92" height="26" rx="5" fill="#E6F1FB" stroke="#185FA5"/>
+    <text x="411" y="87" text-anchor="middle">example 1: GO</text>
+    <rect x="365" y="102" width="92" height="26" rx="5" fill="#E6F1FB" stroke="#185FA5"/>
+    <text x="411" y="119" text-anchor="middle">example 2: home</text>
+    <rect x="365" y="134" width="92" height="26" rx="5" fill="#E6F1FB" stroke="#185FA5"/>
+    <text x="411" y="151" text-anchor="middle">example 3: GO</text>
+    <rect x="365" y="166" width="92" height="26" rx="5" fill="#E6F1FB" stroke="#185FA5"/>
+    <text x="411" y="183" text-anchor="middle">... 8 examples</text>
+  </g>
+  <text x="411" y="212" text-anchor="middle" font-size="12" font-weight="600" fill="#185FA5">Examples</text>
+
+  <!-- Arrows into the neuron -->
+  <g stroke="#878787" stroke-width="1.5" fill="none">
+    <line x1="460" y1="83" x2="528" y2="122"/>
+    <line x1="460" y1="115" x2="526" y2="130"/>
+    <line x1="460" y1="147" x2="526" y2="140"/>
+    <line x1="460" y1="179" x2="528" y2="148"/>
+  </g>
+
+  <!-- The neuron -->
+  <circle cx="560" cy="135" r="34" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.5"/>
+  <text x="560" y="132" text-anchor="middle" font-size="12" font-weight="600" fill="#26215C">neuron</text>
+  <text x="560" y="148" text-anchor="middle" font-size="11" fill="#3C3489">weigh + add</text>
+
+  <!-- Learned weights card -->
+  <rect x="505" y="182" width="150" height="62" rx="6" fill="#EAF3DE" stroke="#3B6D11"/>
+  <text x="580" y="200" text-anchor="middle" font-size="12" font-weight="600" fill="#173404">Learned weights</text>
+  <text x="580" y="217" text-anchor="middle" font-size="11" fill="#27500A">weather +0.1, friends +0.1</text>
+  <text x="580" y="233" text-anchor="middle" font-size="11" fill="#27500A">exam -0.3</text>
+  <line x1="560" y1="170" x2="560" y2="180" stroke="#3B6D11" stroke-width="1.5"/>
+
+  <!-- Feedback loop -->
+  <path d="M 600 150 C 645 160, 645 100, 596 118" fill="none" stroke="#854F0B" stroke-width="1.5"/>
+  <text x="650" y="96" text-anchor="end" font-size="11" fill="#854F0B">adjust</text>
+
+  <text x="507" y="306" text-anchor="middle" font-size="14" font-weight="600" fill="#2C2C2C">Guess, check, adjust</text>
+  <text x="507" y="325" text-anchor="middle" font-size="12" fill="#5E5E5E">(new cases? just add examples)</text>
+</svg>
